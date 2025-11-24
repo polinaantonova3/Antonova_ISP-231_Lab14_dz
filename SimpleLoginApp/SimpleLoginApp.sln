@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleLoginApp", "SimpleLoginApp\SimpleLoginApp.csproj", "{69BD7576-DFBB-4891-ADED-56FC8F0EBFCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{69BD7576-DFBB-4891-ADED-56FC8F0EBFCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69BD7576-DFBB-4891-ADED-56FC8F0EBFCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69BD7576-DFBB-4891-ADED-56FC8F0EBFCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69BD7576-DFBB-4891-ADED-56FC8F0EBFCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4CC5C445-5199-4415-BDC4-C858325BA944}
+	EndGlobalSection
+EndGlobal
